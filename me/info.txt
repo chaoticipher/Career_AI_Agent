@@ -1,0 +1,334 @@
+Name: Harsh Dwivedi
+
+Location: Noida, Uttar Pradesh, India
+
+Email: harsh.cs.d90@gmail.com
+
+Phone: +91 6386428296
+
+Profiles:
+
+LinkedIn
+
+LeetCode
+
+SUMMARY
+
+Harsh Dwivedi is a full-stack developer.
+
+He has experience building enterprise applications using:
+
+.NET
+
+Spring Boot
+
+ReactJS
+
+He also works with:
+
+DevOps
+
+AWS
+
+Cloud-native deployments
+
+Currently he is exploring Generative AI through projects involving:
+
+GPT
+
+Prompt engineering
+
+AI-driven automation
+
+He has strong knowledge of:
+
+Backend systems
+
+Agile development
+
+Modern software architecture
+
+EDUCATION
+
+Degree: B.Tech in Computer Science Engineering
+
+University: Galgotias University
+
+Location: Greater Noida, Uttar Pradesh
+
+Duration: August 2019 – July 2023
+
+CGPA: 7.75
+
+WORK EXPERIENCE
+Application Developer
+
+Company: IBM India Pvt. Ltd.
+
+Location: Noida, Uttar Pradesh
+
+Duration: December 2023 – Present
+
+Responsibilities:
+
+Works in the Claims Intake Workflow team for a major healthcare client.
+
+Develops and maintains applications built using .NET MVC.
+
+These applications support the healthcare auto-adjudication system.
+
+Key Contributions:
+
+Developed and optimized backend controllers.
+
+Reduced manual processing effort.
+
+Operational efficiency improved from 4 FTEs to 2 FTEs.
+
+Collaboration:
+
+Works with client-side analysts.
+
+Works with internal QA teams.
+
+Gathers requirements and validates business logic.
+
+Compliance:
+
+Delivers secure solutions following HIPAA compliance.
+
+Works in an Agile development environment.
+
+Generative AI Work:
+
+Contributes to IBM Consultation Assistant (ICA).
+
+Curates healthcare-specific content.
+
+Supports prompt development.
+
+Actively learning and exploring Generative AI.
+
+React Development Intern
+
+Company: XCITE Foundations
+
+Location: Noida, Uttar Pradesh
+
+Duration: October 2022 – January 2023
+
+Responsibilities:
+
+Developed reusable React components.
+
+Built custom React hooks.
+
+Project:
+
+Worked on a live streaming platform.
+
+Key Features Built:
+
+Recorded video access
+
+Smooth video playback
+
+Improved user experience
+
+Technologies Used:
+
+JavaScript
+
+ReactJS
+
+Bootstrap
+
+PROJECTS
+DocFlow
+
+Date: March 2025
+
+Repository: GitHub
+
+Description:
+
+DocFlow is a scalable SaaS platform for regulatory compliance.
+
+It extends an MIT-licensed open-source project and integrates LLM and Generative AI features.
+
+Features:
+
+Document summarization
+
+Semantic search
+
+Compliance report generation
+
+AI Technologies Used:
+
+OpenAI GPT
+
+Vector embeddings
+
+Backend:
+
+FastAPI
+
+Neo4j knowledge graph for semantic data
+
+Frontend:
+
+Next.js
+
+System Capabilities:
+
+Multi-level workflows
+
+Context-aware AI retrieval
+
+Deployment:
+
+Docker container deployment
+
+Supports scalable AI-driven compliance auditing
+
+AutoStack
+
+Date: December 2024
+
+Description:
+
+AutoStack is a DevOps automation platform built with Spring Boot.
+
+It dynamically generates full-stack applications using JHipster and user-defined configurations.
+
+Backend Capabilities:
+
+Generates deployment files automatically:
+
+Docker Compose
+
+Kubernetes
+
+Automation Features:
+
+Creates GitHub repositories automatically
+
+Deploys applications using GitHub Actions
+
+Full Automation Pipeline:
+
+Code generation
+
+Repository creation
+
+Cloud deployment
+
+Technologies Used:
+
+Spring Boot
+
+REST APIs
+
+Docker
+
+Kubernetes
+
+GitHub Actions
+
+AWS
+
+CERTIFICATIONS
+
+Cloud Developer Associate – AWS
+
+Gen AI Masters 2025 – Udemy
+
+.NET Application Developer – IBM
+
+Java Programming and Problem Solving (DSA) – HackerRank
+
+SKILLS
+Programming Languages
+
+Java
+
+C#
+
+JavaScript
+
+Python
+
+Backend and Frameworks
+
+ASP.NET
+
+NodeJS
+
+Spring Boot
+
+REST APIs
+
+FastAPI
+
+Frontend Technologies
+
+ReactJS
+
+Next.js
+
+Redux
+
+Angular
+
+TailwindCSS
+
+Bootstrap
+
+Cypress
+
+WordPress
+
+Databases
+
+MySQL
+
+PostgreSQL
+
+MongoDB
+
+Neo4j
+
+DevOps and Tools
+
+Docker
+
+Kubernetes
+
+GitHub Actions
+
+Git
+
+AWS CLI
+
+AI and Generative AI
+
+OpenAI GPT
+
+Generative AI
+
+Large Language Models (LLMs)
+
+AI Agents
+
+Prompt Engineering
+
+Vector Embeddings
+
+Software Engineering Practices
+
+System Design (LLD / HLD)
+
+Software Development Life Cycle (SDLC)
+
+Agile Development
